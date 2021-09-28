@@ -1,6 +1,6 @@
 Let me bring here some quick notes to assist in the creation of a ParaView animation, where VTK simulation results are stored in Marenostrum IV (MN-IV). For very large and long transient simulations, there are not enough computational resources (e.g. disk space, memory,...) to download and manipulate the simulation results in our laptop. The animation must be *remotely* created.
 
-This page assumes the format of the animations is a numbered series xxxx.%04d.png. They can be used directly in a LaTeX-Beamer presentation, using the `animate` package, or transformed into a video (see e.g. [How to create and upload a video to the Youtube channel](https://gitlab.com/fempar/fempar/wikis/How-to-create-and-upload-a-video-to-the-youtube-channel)).
+This page assumes the format of the animations is a numbered series xxxx.%04d.png. They can be used directly in a LaTeX-Beamer presentation, using the `animate` package, or transformed into a video (see e.g. [How to create and upload a video to the Youtube channel](https://github.com/gridapapps/GridapGeosciences.jl/wiki/How-to-create-and-upload-a-video-to-the-youtube-channel)).
 
 I will present here a possible workflow starting from any VTK output of a transient FE problem in Marenostrum IV that can be visualized in ParaView. If you, like me, are not proficient with the Python interpreter that runs the ParaView's Python scripts, I recommend you to follow a three-step procedure: 
 
