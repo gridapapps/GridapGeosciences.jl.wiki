@@ -12,8 +12,6 @@ I hope that you can easily adapt these instructions to other contexts.
 
 ### 1. Establish a server-client connection for remote visualization
 
-(Instructions adapted from [Paraview remote visualization](https://vscentrum.be/cluster-doc/postprocessing/paraview-remote-visualization) and [Creating a SSH tunnel using OpenSSH](https://vscentrum.be/client/linux/creating-an-ssh-tunnel) from the Vlaams Supercomputer Centrum.)
-
 1. Install ParaView 5.5.2 version on your computer
 
 There is a single ParaView module in MN-IV (3rd April 2019) for version 5.5.2. For remote visualization, client and server ParaView versions must coincide. [Download](https://www.paraview.org/download/) ParaView 5.5.2 binary files and extract them in the folder of your choice.
