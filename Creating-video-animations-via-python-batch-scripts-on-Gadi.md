@@ -2,5 +2,5 @@ The following pages may help in order to create a python batch script which, whe
 
 * https://opus.nci.org.au/display/Help/Paraview
 * https://github.com/gridapapps/GridapGeosciences.jl/wiki/How-to-save-a-ParaView-animation-in-Marenostrum-IV
-* https://gitlab.com/fempar/fempar/-/wikis/How-to-create-and-upload-a-video-to-the-youtube-channel
+* https://github.com/gridapapps/GridapGeosciences.jl/wiki/How-to-create-and-upload-a-video-to-the-youtube-channel
 
