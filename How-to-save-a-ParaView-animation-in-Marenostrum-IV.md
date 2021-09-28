@@ -76,8 +76,6 @@ Client connected.
 
 A plugin manager window may also appear in your desktop ParaView. You can close it. The pipeline browser should show that you are remotely connected (via the ssh tunnel).
 
-![Selection_181](uploads/f139f4eb24530e5f6627dc00800864bf/Selection_181.png)
-
 After establishing the connection, you can access the simulation data in the remote server (`File > Open`). The server processes and renders the data, while you control the visualization from your desktop. 
 
 This is very useful to configure how you want to export the animation, but I do not think it is the best way to save the animation itself. The resources accessible in the interactive session are much lower (1 shared node?) than in the compute nodes. 
@@ -92,8 +90,8 @@ Configure the animation as usual. Trace all the process with `Tools > Start Trac
 
 **Remark:** In the `Save Animation Options` dialogue I recommend you to toggle the advanced properties and choose a small frame window, export only the first `png` snapshots. This is enough to (1) verify that the output has been well generated and (2) get the configuration script.
 
-After stopping the trace, a window prompts with the script contents. Save it in the login node of MN-IV. I attach a [sample_script.py](uploads/73f7d3e9709b2e0b65c8bf1beecf7ced/sample_script.py) to help you check it worked. You can now tweak the script, e.g. extend the frame window to save the whole animation.
+After stopping the trace, a window prompts with the script contents. Save it in the login node of MN-IV.
 
 ### 3. Use the script to launch a graphical job in Marenostrum running the animation processing.
 
-Return to the login node. If you open a new session, remember to enable X11 forwarding, i.e. `ssh -X ...`. Prepare a job script as usual and launch the job telling ParaView to execute the script you generated. The command to be executed launches `pvbatch`, ParaView's pyhton interpreter for batch processing, and it *must* include the slurm directive `#SBATCH --x11=batch`, because it is a graphical job. I attach a [sample_job_script.py](uploads/eb80c0a2ca75eeea46f93964493c306e/sample_job_script.py) to help you design your own one. The animation frames will be saved in the output folder indicated in the ParaView python script.
+Return to the login node. If you open a new session, remember to enable X11 forwarding, i.e. `ssh -X ...`. Prepare a job script as usual and launch the job telling ParaView to execute the script you generated. The command to be executed launches `pvbatch`, ParaView's python interpreter for batch processing, and it *must* include the slurm directive `#SBATCH --x11=batch`, because it is a graphical job. The animation frames will be saved in the output folder indicated in the ParaView python script.
